@@ -4,7 +4,7 @@ In this project I create the Database with Docker compose.
 
 ### 1. Setup
 
-The docker compose will create 2 database `db_leader` and `db_follower`. We can see [click](www.google.com)
+The docker compose will create 2 database `db_leader` and `db_follower`. We can see [click](https://github.com/Agam33/db-practice/blob/main/single-leader/docker-compose.yaml)
 
 ### 2. Configuration Leader
 
